@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfólio Multipersona
 
 Demo: [https://dso15.space](https://dso15.space)
@@ -110,3 +111,7 @@ portifolio commit/
 ---
 
 Este projeto é uma base histórica, não é a versão final online.
+=======
+# portifolio
+portfolio inicial desc
+>>>>>>> 7e68a6ed3795341df2f0391a02632d7a1a461e4e
